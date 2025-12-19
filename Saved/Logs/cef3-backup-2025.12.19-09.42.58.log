@@ -1,0 +1,14 @@
+[355304:354024:1219/173407.457:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[355304:354024:1219/173407.570:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[355304:354024:1219/173413.009:ERROR:device_event_log_impl.cc(196)] [17:34:12.985] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: 找不到元素。 (0x490)
+[345572:320196:1219/173414.350:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C8BA745398FB0FFD75044F810EAE4576 will be ignored
+[355304:354888:1219/173415.045:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[355304:354024:1219/173415.660:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[355304:354024:1219/173415.660:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[355304:354024:1219/173415.660:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[355304:354024:1219/173415.660:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[355304:354888:1219/173415.664:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,9]
+[354988:352236:1219/173639.231:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-F4464E138E51C142171400D615AAB452 will be ignored
+[366440:363024:1219/173639.565:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[366440:363024:1219/173639.565:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[355304:354024:1219/174258.461:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

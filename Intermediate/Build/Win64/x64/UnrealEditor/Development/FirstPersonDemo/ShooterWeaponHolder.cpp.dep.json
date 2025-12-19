@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\games\\ue_project\\firstpersondemo\\source\\firstpersondemo\\variant_shooter\\weapons\\shooterweaponholder.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\x64\\firstpersondemoeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\firstpersondemo\\definitions.firstpersondemo.h",
+            "c:\\games\\ue_project\\firstpersondemo\\source\\firstpersondemo\\variant_shooter\\weapons\\shooterweaponholder.h",
+            "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\unrealeditor\\inc\\firstpersondemo\\uht\\shooterweaponholder.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

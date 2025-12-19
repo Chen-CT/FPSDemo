@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Games\\UE_project\\FirstPersonDemo\\Source\\FirstPersonDemo\\FirstPersonDemo.Build.cs",
+		"C:\\Games\\UE_project\\FirstPersonDemo\\Source\\FirstPersonDemo.Target.cs",
+		"C:\\Games\\UE_project\\FirstPersonDemo\\Source\\FirstPersonDemoEditor.Target.cs"
+	],
+	"EngineVersion": "5.7.1"
+}

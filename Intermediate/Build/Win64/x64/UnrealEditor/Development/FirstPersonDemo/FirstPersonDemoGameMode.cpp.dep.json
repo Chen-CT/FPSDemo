@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\games\\ue_project\\firstpersondemo\\source\\firstpersondemo\\firstpersondemogamemode.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\x64\\firstpersondemoeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\firstpersondemo\\definitions.firstpersondemo.h",
+            "c:\\games\\ue_project\\firstpersondemo\\source\\firstpersondemo\\firstpersondemogamemode.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "c:\\games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\unrealeditor\\inc\\firstpersondemo\\uht\\firstpersondemogamemode.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

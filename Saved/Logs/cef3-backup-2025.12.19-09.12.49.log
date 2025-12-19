@@ -1,0 +1,12 @@
+[368360:338644:1219/171033.664:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[368360:338644:1219/171033.771:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[368956:336440:1219/171037.789:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-1EF138E43FA56E5BA75CD0B978D8AF3C will be ignored
+[368360:354520:1219/171038.648:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[368360:338644:1219/171039.219:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[368360:338644:1219/171039.219:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[368360:354520:1219/171039.223:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[368360:338644:1219/171039.223:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[368360:338644:1219/171039.223:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[368360:338644:1219/171039.431:ERROR:device_event_log_impl.cc(196)] [17:10:39.425] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: 找不到元素。 (0x490)
+[372952:360268:1219/171249.801:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[372952:360268:1219/171249.801:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.

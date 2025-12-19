@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "FirstPersonDemo",
+			"Path": "..\\Source\\FirstPersonDemo.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "FirstPersonDemoEditor",
+			"Path": "..\\Source\\FirstPersonDemoEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

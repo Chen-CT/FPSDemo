@@ -1,0 +1,36 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\games\\ue_project\\firstpersondemo\\source\\firstpersondemo\\variant_shooter\\ai\\shooternpcspawner.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\x64\\firstpersondemoeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\firstpersondemo\\definitions.firstpersondemo.h",
+            "c:\\games\\ue_project\\firstpersondemo\\source\\firstpersondemo\\variant_shooter\\ai\\shooternpcspawner.h",
+            "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\unrealeditor\\inc\\firstpersondemo\\uht\\shooternpcspawner.generated.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\components\\capsulecomponent.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\components\\shapecomponent.h",
+            "c:\\games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\shapecomponent.generated.h",
+            "c:\\games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\capsulecomponent.generated.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\components\\arrowcomponent.h",
+            "c:\\games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\arrowcomponent.generated.h",
+            "c:\\games\\ue_project\\firstpersondemo\\source\\firstpersondemo\\variant_shooter\\ai\\shooternpc.h",
+            "c:\\games\\ue_project\\firstpersondemo\\source\\firstpersondemo\\firstpersondemocharacter.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\gameframework\\character.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\gameframework\\charactermovementreplication.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\net\\core\\public\\net\\core\\nettoken\\nettokenexportcontext.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\net\\iris\\public\\iris\\serialization\\irisobjectreferencepackagemap.h",
+            "c:\\games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\iriscore\\uht\\irisobjectreferencepackagemap.generated.h",
+            "c:\\games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\charactermovementreplication.generated.h",
+            "c:\\games\\ue_5.7\\engine\\source\\runtime\\engine\\classes\\gameframework\\rootmotionsource.h",
+            "c:\\games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\rootmotionsource.generated.h",
+            "c:\\games\\ue_5.7\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
+            "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\unrealeditor\\inc\\firstpersondemo\\uht\\firstpersondemocharacter.generated.h",
+            "c:\\games\\ue_project\\firstpersondemo\\source\\firstpersondemo\\variant_shooter\\weapons\\shooterweaponholder.h",
+            "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\unrealeditor\\inc\\firstpersondemo\\uht\\shooterweaponholder.generated.h",
+            "c:\\games\\ue_project\\firstpersondemo\\intermediate\\build\\win64\\unrealeditor\\inc\\firstpersondemo\\uht\\shooternpc.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

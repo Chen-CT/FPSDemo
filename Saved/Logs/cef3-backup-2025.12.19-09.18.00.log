@@ -1,0 +1,10 @@
+[358004:343212:1219/171753.151:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[358004:343212:1219/171753.248:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[355992:362720:1219/171757.818:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-329BEC761505764F0DA257CE53E25CFD will be ignored
+[358004:355316:1219/171759.534:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[358004:343212:1219/171800.167:ERROR:device_event_log_impl.cc(196)] [17:17:59.851] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: 找不到元素。 (0x490)
+[358004:343212:1219/171800.839:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[358004:343212:1219/171800.839:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[358004:343212:1219/171800.840:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[358004:343212:1219/171800.840:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[358004:355316:1219/171800.849:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
